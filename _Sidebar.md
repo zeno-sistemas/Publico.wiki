@@ -1,4 +1,5 @@
-|[Click here](https://github.com/)|
+|[Click here](https://github.com/)|[Or here](https://github.com/)|[Or here](https://github.com/)|
+|---|---|---|
 <details open>
    <summary><font size='14'>Home</font></summary>
    <ul>
