@@ -1,5 +1,5 @@
 <details>
-<summary>Heading</summary>
+<summary style='background-color#F0FFF0'>Heading</summary>
 <ul>
 <li> <summary>markdown list 1</summary></li>
 <ul>
