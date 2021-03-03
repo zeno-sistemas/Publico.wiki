@@ -1,7 +1,7 @@
 <details open>
    <summary>Heading</summary>
    <details>
-      <summary>     Heading</summary>
+>      <summary>Heading</summary>
          [teste1]
    </details>
 <ul>
