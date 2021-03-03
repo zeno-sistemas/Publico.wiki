@@ -1,5 +1,9 @@
 <details open>
-<summary>Heading</summary>
+   <summary>Heading</summary>
+   <details open>
+      <summary>Heading</summary>
+         [teste1]
+   </details>
 <ul>
 <li> <summary>markdown list 1</summary></li>
 <ul>
