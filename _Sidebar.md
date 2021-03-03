@@ -5,7 +5,7 @@
          <summary>Processo</summary>
          <ul>
             <li> <a style="color: #FF0000;" href='http://www.google.com.br'>Processo de produção</a></li>
-            <li> nested list 2</li>
+            <li> <span style="color: #FF0000;">nested list 2</span></li>
 <details>
          <summary>Processo</summary>
       </details>
