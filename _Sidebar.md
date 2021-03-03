@@ -1,10 +1,10 @@
 <details open>
-    <summary>Home</summary>
+    <summary><strong>Home</strong></summary>
     <ul>
         <details>
-            <summary>Processo</summary>
+            <summary><strong>Processos</strong></summary>
             <ul>
-                <li> <a href='http://www.google.com.br'><strong>Processo de produção</strong></a></li>
+                <li> <a href='http://www.google.com.br'>Mantis, Issue, branch e pull request (PR)</a></li>
                 <li> nested list 2</li>
                 <li> nested list 2</li>
                 <details>
