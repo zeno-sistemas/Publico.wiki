@@ -1,5 +1,5 @@
 <details open>
-   <summary><b>Home</b></summary>
+   <summary><font size='14'>Home</font></summary>
    <ul>
       <details>
          <summary>Processo</summary>
